@@ -1,0 +1,41 @@
+[
+  {
+    "id": "14305e78-a1a4-42bb-a661-00d0d3a8eef6",
+    "title": "Test ticket",
+    "description": "Testing AC",
+    "status": "RESOLVED",
+    "priority": "HIGH",
+    "tags": [
+      "bug",
+      "auth"
+    ],
+    "createdAt": "2026-03-31T08:35:15.732Z",
+    "updatedAt": "2026-03-31T08:50:27.671Z"
+  },
+  {
+    "id": "caffd608-4066-4429-9dbf-12869d528366",
+    "title": "Fix login bug",
+    "description": "User cannot login with Google",
+    "status": "OPEN",
+    "priority": "HIGH",
+    "tags": [
+      "bug",
+      "auth"
+    ],
+    "createdAt": "2026-03-31T08:45:15.608Z",
+    "updatedAt": "2026-03-31T08:45:15.608Z"
+  },
+  {
+    "id": "ed1495df-a1c7-4bc9-8d47-795c71e07897",
+    "title": "Fix login bug",
+    "description": "User cannot login with Google",
+    "status": "OPEN",
+    "priority": "HIGH",
+    "tags": [
+      "bug",
+      "auth"
+    ],
+    "createdAt": "2026-03-31T08:45:22.263Z",
+    "updatedAt": "2026-03-31T08:45:22.263Z"
+  }
+]
